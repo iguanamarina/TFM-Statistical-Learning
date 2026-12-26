@@ -20,7 +20,7 @@ library("dplyr") # para las cañerías
 
 # Establecer la ruta a la carpeta que contiene las imágenes NIfTI
 # data_folder <- "C:/Users/Juan A. Arias/Desktop/TFM/PETmasked"
-data_folder <- "~/GitHub/TFM-Statistical-Learning/PETmasked"
+data_folder <- "~/GitHub/tfm-aprendizaje-estadistico-2023/PETmasked"
 
 # Cargar los archivos con extensión .hdr en la carpeta
 nifti_data_z30 <- list()
@@ -118,7 +118,7 @@ for (cp in tune_grid$.cp) {
 }
 
 saveRDS(best_model, file = "bestmodel.RDS")
-bestmodel <- readRDS("~/GitHub/TFM-Statistical-Learning/bestmodel.RDS")
+bestmodel <- readRDS("~/GitHub/tfm-aprendizaje-estadistico-2023/bestmodel.RDS")
 
 # Mejor modelo
 print(bestmodel)

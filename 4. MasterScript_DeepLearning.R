@@ -23,7 +23,7 @@ library(caret)
 library(tensorflow)
 
 # Establecer el directorio de trabajo
-setwd("~/GitHub/TFM-Statistical-Learning")
+setwd("~/GitHub/tfm-aprendizaje-estadistico-2023")
 # setwd("C:/Users/Juan A. Arias/Desktop/TFM")
 
 # Cargar los datos preprocesados
@@ -209,7 +209,7 @@ print(cm_ap)
 # INGENIERÍA DE CARACTERÍSTICAS
 ####
 
-list_points <- readRDS("~/GitHub/TFM-Statistical-Learning/list_points.RDS")
+list_points <- readRDS("~/GitHub/tfm-aprendizaje-estadistico-2023/list_points.RDS")
 
 # 1. Carga las coordenadas con pesos segun SCC_COMP_1
 

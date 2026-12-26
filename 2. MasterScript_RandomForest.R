@@ -9,7 +9,7 @@ library(randomForest)
 library(caret)
 
 # Establecer el directorio de trabajo
-setwd("~/GitHub/TFM-Statistical-Learning")
+setwd("~/GitHub/tfm-aprendizaje-estadistico-2023")
 # setwd("C:/Users/Juan A. Arias/Desktop/TFM")
 
 # Cargar los datos preprocesados
